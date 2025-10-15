@@ -4,9 +4,10 @@
 
 ## 技術スタック
 
-- **エンジン**: Godot 4.4以上
-- **言語**: GDScript
+- **エンジン**: Godot 4.4以上 (.NET版)
+- **言語**: C# 12 (.NET 8.0)
 - **ジャンル**: Auto Battler (オートチェス)
+- **スタイル**: 関数型プログラミング（record types、静的メソッド）
 
 ## ゲーム概要
 
@@ -34,17 +35,23 @@
 
 ### 必要なもの
 
-1. Godot Engine 4.4以上
-   - [公式サイト](https://godotengine.org/)からダウンロード
+1. **.NET SDK 8.0**
+   - [.NET公式サイト](https://dotnet.microsoft.com/download/dotnet/8.0)からダウンロード
 
-### プロジェクト作成手順
+2. **Godot Engine 4.4以上 (.NET版)**
+   - [公式サイト](https://godotengine.org/download/)から**.NET版**をダウンロード
+   - ⚠️ 注意: 通常版ではなく「.NET」タブから選択
 
-1. Godot Engineを起動
-2. 「新規プロジェクト」をクリック
-3. プロジェクト名: `レンチンバトル`
-4. プロジェクトパス: このディレクトリを指定
-5. レンダラー: Forward+ (3Dは不要だが推奨)
-6. 「作成して編集」をクリック
+### セットアップ手順
+
+詳細は **[SETUP_CSHARP.md](SETUP_CSHARP.md)** を参照してください。
+
+**簡易手順:**
+
+1. .NET SDK 8.0をインストール
+2. Godot Engine (.NET版) をダウンロード
+3. Godotでこのプロジェクトを開く
+4. 自動ビルドが完了するのを待つ
 
 ## 開発状況
 
@@ -62,18 +69,27 @@
 
 ```
 レンチンバトル/
-├── scenes/          # ゲームシーン
-│   ├── main/       # メインゲーム
-│   ├── shop/       # ショップフェーズ
-│   ├── battle/     # 戦闘フェーズ
-│   └── pieces/     # コマ
-├── scripts/
-│   ├── autoload/   # グローバルスクリプト
-│   ├── models/     # データモデル
-│   ├── systems/    # ゲームシステム
-│   └── ai/         # AI関連
-├── assets/         # アセット（画像、音声等）
-├── data/           # ゲームデータ（JSON）
+├── RenchinBattle.csproj  # C#プロジェクト
+├── Scripts/              # C#ソースコード
+│   ├── Models/          # データモデル（record types）
+│   │   ├── PieceData.cs
+│   │   └── PlayerData.cs
+│   ├── Autoload/        # グローバルシングルトン
+│   │   ├── SignalBus.cs
+│   │   ├── PieceDatabase.cs
+│   │   └── GameManager.cs
+│   ├── Systems/         # ゲームシステム（静的メソッド）
+│   │   ├── PowerSystem.cs
+│   │   ├── SynergySystem.cs
+│   │   ├── BattleSystem.cs
+│   │   └── ShopSystem.cs
+│   ├── AI/              # AIシステム（静的メソッド）
+│   │   ├── AIEvaluator.cs
+│   │   └── AIPlayer.cs
+│   └── MainGameController.cs
+├── scenes/              # Godotシーン（UI）
+├── data/                # ゲームデータ（JSON）
+│   └── pieces.json     # 25種類のコマデータ
 └── project.godot
 ```
 

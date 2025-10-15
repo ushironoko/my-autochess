@@ -8,10 +8,16 @@ export.cfg
 export_presets.cfg
 *.import
 
-# Mono-specific ignores (C# support)
+# C# / .NET specific ignores
 .mono/
 data_*/
 mono_crash.*.json
+*.csproj.user
+bin/
+obj/
+.vs/
+.vscode/
+*.DotSettings.user
 
 # System/tool-specific ignores
 .DS_Store
