@@ -1,0 +1,346 @@
+{
+  "pieces": [
+    {
+      "id": "veg_carrot",
+      "name": "ニンジン",
+      "race": "vegetable",
+      "attack": 25,
+      "health": 70,
+      "required_power": 60,
+      "rarity": "common",
+      "ability": "攻撃時、10%の確率で相手を2ターン気絶させる"
+    },
+    {
+      "id": "veg_broccoli",
+      "name": "ブロッコリー",
+      "race": "vegetable",
+      "attack": 30,
+      "health": 60,
+      "required_power": 70,
+      "rarity": "common",
+      "ability": "戦闘開始時、全野菜の防御力+5"
+    },
+    {
+      "id": "veg_potato",
+      "name": "ジャガイモ",
+      "race": "vegetable",
+      "attack": 20,
+      "health": 100,
+      "required_power": 80,
+      "rarity": "common",
+      "ability": "HP50%以下で防御力+20"
+    },
+    {
+      "id": "veg_corn",
+      "name": "トウモロコシ",
+      "race": "vegetable",
+      "attack": 65,
+      "health": 140,
+      "required_power": 170,
+      "rarity": "rare",
+      "ability": "攻撃時、自分のHPを10回復"
+    },
+    {
+      "id": "veg_pumpkin",
+      "name": "カボチャ",
+      "race": "vegetable",
+      "attack": 110,
+      "health": 250,
+      "required_power": 280,
+      "rarity": "epic",
+      "ability": "戦闘開始時、全野菜のHP+30、攻撃力+15"
+    },
+    {
+      "id": "meat_chicken",
+      "name": "チキン",
+      "race": "meat",
+      "attack": 35,
+      "health": 55,
+      "required_power": 70,
+      "rarity": "common",
+      "ability": "攻撃速度+20%（先制攻撃の確率上昇）"
+    },
+    {
+      "id": "meat_pork",
+      "name": "ポーク",
+      "race": "meat",
+      "attack": 30,
+      "health": 80,
+      "required_power": 75,
+      "rarity": "common",
+      "ability": "被ダメージ時、10%の確率で反撃（攻撃力の50%）"
+    },
+    {
+      "id": "meat_beef",
+      "name": "ビーフ",
+      "race": "meat",
+      "attack": 40,
+      "health": 75,
+      "required_power": 90,
+      "rarity": "common",
+      "ability": "クリティカル率+15%（ダメージ1.5倍）"
+    },
+    {
+      "id": "meat_lamb",
+      "name": "ラム",
+      "race": "meat",
+      "attack": 70,
+      "health": 130,
+      "required_power": 180,
+      "rarity": "rare",
+      "ability": "攻撃時、50%の確率で2回攻撃"
+    },
+    {
+      "id": "meat_wagyu",
+      "name": "和牛",
+      "race": "meat",
+      "attack": 120,
+      "health": 220,
+      "required_power": 290,
+      "rarity": "epic",
+      "ability": "全肉のクリティカル率+25%、クリティカルダメージ2倍"
+    },
+    {
+      "id": "fish_shrimp",
+      "name": "エビ",
+      "race": "fish",
+      "attack": 28,
+      "health": 50,
+      "required_power": 60,
+      "rarity": "common",
+      "ability": "回避率+15%（攻撃を無効化）"
+    },
+    {
+      "id": "fish_salmon",
+      "name": "サーモン",
+      "race": "fish",
+      "attack": 32,
+      "health": 65,
+      "required_power": 75,
+      "rarity": "common",
+      "ability": "毎ターン開始時、HP+8回復"
+    },
+    {
+      "id": "fish_squid",
+      "name": "イカ",
+      "race": "fish",
+      "attack": 35,
+      "health": 60,
+      "required_power": 80,
+      "rarity": "common",
+      "ability": "攻撃時、相手の攻撃力-10（1ターン）"
+    },
+    {
+      "id": "fish_tuna",
+      "name": "マグロ",
+      "race": "fish",
+      "attack": 75,
+      "health": 120,
+      "required_power": 190,
+      "rarity": "rare",
+      "ability": "回避成功時、即座に反撃（攻撃力の80%）"
+    },
+    {
+      "id": "fish_unagi",
+      "name": "ウナギ",
+      "race": "fish",
+      "attack": 100,
+      "health": 280,
+      "required_power": 300,
+      "rarity": "epic",
+      "ability": "全魚の回避率+25%、毎ターンHP+15回復"
+    },
+    {
+      "id": "dessert_pudding",
+      "name": "プリン",
+      "race": "dessert",
+      "attack": 22,
+      "health": 90,
+      "required_power": 65,
+      "rarity": "common",
+      "ability": "倒されたとき、ランダムな味方のHP+30回復"
+    },
+    {
+      "id": "dessert_icecream",
+      "name": "アイスクリーム",
+      "race": "dessert",
+      "attack": 26,
+      "health": 70,
+      "required_power": 70,
+      "rarity": "common",
+      "ability": "攻撃時、10%の確率で相手を凍結（1ターン行動不能）"
+    },
+    {
+      "id": "dessert_cake",
+      "name": "ケーキ",
+      "race": "dessert",
+      "attack": 30,
+      "health": 85,
+      "required_power": 85,
+      "rarity": "common",
+      "ability": "戦闘開始時、全デザートのHP+20"
+    },
+    {
+      "id": "dessert_cookie",
+      "name": "クッキー",
+      "race": "dessert",
+      "attack": 55,
+      "health": 150,
+      "required_power": 160,
+      "rarity": "rare",
+      "ability": "被ダメージ時、30%の確率でダメージ無効化"
+    },
+    {
+      "id": "dessert_tiramisu",
+      "name": "ティラミス",
+      "race": "dessert",
+      "attack": 95,
+      "health": 260,
+      "required_power": 270,
+      "rarity": "epic",
+      "ability": "全デザートのHP+50、倒れた味方を1度だけHP30%で復活"
+    },
+    {
+      "id": "drink_coffee",
+      "name": "コーヒー",
+      "race": "drink",
+      "attack": 38,
+      "health": 55,
+      "required_power": 75,
+      "rarity": "common",
+      "ability": "戦闘開始時、全味方の攻撃速度+10%"
+    },
+    {
+      "id": "drink_tea",
+      "name": "お茶",
+      "race": "drink",
+      "attack": 24,
+      "health": 75,
+      "required_power": 65,
+      "rarity": "common",
+      "ability": "毎ターン、全味方のHP+5回復"
+    },
+    {
+      "id": "drink_juice",
+      "name": "ジュース",
+      "race": "drink",
+      "attack": 32,
+      "health": 65,
+      "required_power": 70,
+      "rarity": "common",
+      "ability": "戦闘開始時、ランダムな味方の攻撃力+20"
+    },
+    {
+      "id": "drink_smoothie",
+      "name": "スムージー",
+      "race": "drink",
+      "attack": 60,
+      "health": 135,
+      "required_power": 175,
+      "rarity": "rare",
+      "ability": "全味方のHP+15回復、状態異常を1つ解除"
+    },
+    {
+      "id": "drink_champagne",
+      "name": "シャンパン",
+      "race": "drink",
+      "attack": 105,
+      "health": 240,
+      "required_power": 285,
+      "rarity": "epic",
+      "ability": "全飲み物の攻撃力+30%、毎ターン全味方のHP+10"
+    }
+  ],
+  "races": [
+    {
+      "id": "vegetable",
+      "name": "野菜",
+      "synergy": [
+        {
+          "count": 2,
+          "effect": "全野菜の攻撃力+10%"
+        },
+        {
+          "count": 3,
+          "effect": "全野菜の攻撃力+25%、HP+10%"
+        },
+        {
+          "count": 4,
+          "effect": "全野菜の攻撃力+40%、HP+25%、防御力+15"
+        }
+      ]
+    },
+    {
+      "id": "meat",
+      "name": "肉",
+      "synergy": [
+        {
+          "count": 2,
+          "effect": "全肉の攻撃力+15%"
+        },
+        {
+          "count": 3,
+          "effect": "全肉の攻撃力+30%、クリティカル率+10%"
+        },
+        {
+          "count": 4,
+          "effect": "全肉の攻撃力+50%、クリティカル率+20%、クリティカルダメージ2倍"
+        }
+      ]
+    },
+    {
+      "id": "fish",
+      "name": "魚",
+      "synergy": [
+        {
+          "count": 2,
+          "effect": "全魚の回避率+10%"
+        },
+        {
+          "count": 3,
+          "effect": "全魚の回避率+20%、HP再生+5/ターン"
+        },
+        {
+          "count": 4,
+          "effect": "全魚の回避率+35%、HP再生+10/ターン、反撃ダメージ+50%"
+        }
+      ]
+    },
+    {
+      "id": "dessert",
+      "name": "デザート",
+      "synergy": [
+        {
+          "count": 2,
+          "effect": "全デザートのHP+15%"
+        },
+        {
+          "count": 3,
+          "effect": "全デザートのHP+30%、被ダメージ-10%"
+        },
+        {
+          "count": 4,
+          "effect": "全デザートのHP+50%、被ダメージ-20%、倒されたとき味方全体HP+20回復"
+        }
+      ]
+    },
+    {
+      "id": "drink",
+      "name": "飲み物",
+      "synergy": [
+        {
+          "count": 2,
+          "effect": "毎ターン全味方のHP+5回復"
+        },
+        {
+          "count": 3,
+          "effect": "毎ターン全味方のHP+10回復、攻撃速度+15%"
+        },
+        {
+          "count": 4,
+          "effect": "毎ターン全味方のHP+18回復、攻撃速度+30%、状態異常無効"
+        }
+      ]
+    }
+  ]
+}
